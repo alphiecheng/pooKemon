@@ -1,0 +1,8 @@
+
+{
+  "name": "Hydration Hero & Poo-kemon Tracker",
+  "description": "A gamified health application that helps kids track hydration and digestive health through cute 'Poo-kemon' characters and AI-powered health tips.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
